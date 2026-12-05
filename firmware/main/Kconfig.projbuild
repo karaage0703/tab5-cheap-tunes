@@ -1,0 +1,6 @@
+menu "Tab5 PCM capture"
+    config TAB5_OUTPUT_VOLUME
+        int "Initial codec output volume (percent)"
+        range 0 60
+        default 50
+endmenu

@@ -1,0 +1,38 @@
+{
+  "bpm": 132,
+  "beats": 8,
+  "pulse1": [
+    {"at": 0, "length": 0.4, "note": 83, "duty": 1},
+    {"at": 0.5, "length": 0.4, "note": 79, "duty": 1},
+    {"at": 1, "length": 0.4, "note": 76, "duty": 1},
+    {"at": 1.5, "length": 0.7, "note": 83, "duty": 1, "decay": 3},
+    {"at": 3, "length": 0.45, "note": 81, "duty": 2},
+    {"at": 3.5, "length": 0.45, "note": 76, "duty": 2},
+    {"at": 4, "length": 0.85, "note": 79, "duty": 1},
+    {"at": 5, "length": 0.5, "note": 74, "duty": 1},
+    {"at": 5.75, "length": 1.5, "note": 79, "duty": 1, "decay": 3}
+  ],
+  "pulse2": [
+    {"at": 0, "length": 1.73, "note": 64, "duty": 0, "volume": 7},
+    {"at": 2, "length": 1.6, "note": 60, "duty": 0, "volume": 8},
+    {"at": 4, "length": 0.85, "note": 67, "duty": 0, "volume": 7},
+    {"at": 5.75, "length": 1.5, "note": 71, "duty": 0, "volume": 8, "decay": 4}
+  ],
+  "triangle": [
+    {"at": 0, "length": 0.85, "note": 40},
+    {"at": 1, "length": 0.85, "note": 40},
+    {"at": 2, "length": 0.85, "note": 48},
+    {"at": 3, "length": 0.85, "note": 48},
+    {"at": 4, "length": 0.85, "note": 43},
+    {"at": 5, "length": 0.7, "note": 43},
+    {"at": 5.75, "length": 1.5, "note": 43}
+  ],
+  "noise": [
+    {"at": 0, "length": 0.12, "period": 8, "volume": 11, "short": true},
+    {"at": 1, "length": 0.18, "period": 6, "volume": 9},
+    {"at": 2, "length": 0.18, "period": 10, "volume": 12},
+    {"at": 3, "length": 0.18, "period": 7, "volume": 9},
+    {"at": 4, "length": 0.17, "period": 10, "volume": 11},
+    {"at": 5.75, "length": 0.25, "period": 9, "volume": 12, "short": true}
+  ]
+}
